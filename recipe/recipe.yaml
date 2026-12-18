@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.6.0"
+  version: "0.7.0"
 
 package:
   name: python-sbom
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/p/python-sbom/python_sbom-${{ version }}.tar.gz
-  sha256: 421c17401046b3eeafb5b46cdac1ff3b5d56664ea63fb2b0155977fe11c54898
+  sha256: fdafa03cb556cf8132b78acbe9a033c56055d3a79e062d7666a5c37da502c4ff
 
 build:
   number: 0
